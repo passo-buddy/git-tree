@@ -1,0 +1,1 @@
+{ "name": "git-tree", "version": "0.2.0", "description": "Shows a repository's branch tree, Sourcetree-style, in a pane beside the chat", "license": "MIT", "types": "./types/index.d.ts" }
